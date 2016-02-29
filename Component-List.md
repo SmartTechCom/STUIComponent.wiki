@@ -1,10 +1,13 @@
 # 控件列表
+```
+Wiki填写模板
 ## 名称(v最新版本号) 
 1. 作用
 2. 用法
 3. 使用代码举例
 (4. 其他)
 From:维护人
+```
 
 ##LoopPage(v0.0.2)
 1. 作用：轮播图控件
@@ -30,3 +33,4 @@ lazy var loopPage : LoopPage = {
         return page
     }()
 ```
+From：Azen.Xu
