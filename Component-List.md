@@ -9,9 +9,9 @@ From:维护人
 ##LoopPage(v0.0.2)
 1. 作用：轮播图控件
 2. 用法：
-- 使用LoopPage(frame:xxx:xxx:xxx:)的便捷构造方法创造LoopPage对象
-- 通过闭包设置数据源和每个轮播图的点击事件
-- timeInterval设置为0时，不启用自动轮播
+  - 使用LoopPage(frame:xxx:xxx:xxx:)的便捷构造方法创造LoopPage对象
+  - 通过闭包设置数据源和每个轮播图的点击事件
+  - timeInterval设置为0时，不启用自动轮播
 3. 使用代码举例：
 ```Swift
 lazy var loopPage : LoopPage = {
